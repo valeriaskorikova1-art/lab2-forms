@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Лабораторна: Форми + Валідація</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Форми + базова перевірка даних (JavaScript)</h1>
+
+    <section class="card">
+      <h2>Реєстрація</h2>
+      <form id="registerForm" novalidate>
+        <div class="field">
+          <label for="regName">Ім’я</label>
+          <input id="regName" type="text" placeholder="Ваше ім’я" />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="regEmail">Email</label>
+          <input id="regEmail" type="email" placeholder="name@example.com" />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="regPass">Пароль</label>
+          <input id="regPass" type="password" placeholder="Мінімум 6 символів" />
+          <small class="error"></small>
+        </div>
+
+        <div class="field">
+          <label for="regPass2">Повтор пароля</label>
+          <input id="regPass2" type="password" placeholder="Повторіть пароль" />
+          <small class="error"></small>
+        </div>
+
+        <button type="submit" class="btn">Надіслати</button>
+        <p class="form-message"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
